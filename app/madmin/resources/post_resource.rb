@@ -9,6 +9,18 @@ class PostResource < Madmin::Resource
   #attribute :image, direct_upload: true
   #attribute :attachments, direct_upload: true
 
+  collection_action do
+    link_to "Bulk Import", bulk_import_admin_posts_path, class: "btn btn-secondary"
+  end
+
+  collection_action do
+    link_to "Export CSV", export_admin_posts_path(format: :csv), class: "btn btn-secondary"
+  end
+
+  #def self.scope_label(name)
+  #  name.to_s.titleize
+  #end
+
   #member_action do |record|
   #  link_to "Publish", publish_admin_post_path(record), class: "btn btn-secondary"
   #end

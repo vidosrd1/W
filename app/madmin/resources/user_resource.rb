@@ -8,6 +8,7 @@ class UserResource < Madmin::Resource
   attribute :remember_created_at
   attribute :created_at, form: false
   attribute :updated_at, form: false
+  #attribute :api_token, filter: false
 
   # Associations
 
