@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  devise_for :admins
   draw :madmin
   resources :articles
   resources :tags
