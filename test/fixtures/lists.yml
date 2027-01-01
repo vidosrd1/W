@@ -3,7 +3,9 @@
 one:
   title: MyString
   name: MyString
+  art: one
 
 two:
   title: MyString
   name: MyString
+  art: two

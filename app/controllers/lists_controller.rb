@@ -29,7 +29,7 @@ class ListsController < ApplicationController
       render :index
     end
 
-  rescue Pagy::OverflowError
+  rescue Pagy::OptionError
     #redirect_to root_path(page: 1)
     params[:page] = 1
     retry

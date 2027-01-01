@@ -17,7 +17,7 @@ class ListsControllerTest < ActionDispatch::IntegrationTest
 
   test "should create list" do
     assert_difference("List.count") do
-      post lists_url, params: { list: { name: @list.name, title: @list.title } }
+      post lists_url, params: { list: { name: @list.name, title: @list.title, art_id: @list.art_id } }
     end
 
     assert_redirected_to list_url(List.last)
@@ -34,7 +34,7 @@ class ListsControllerTest < ActionDispatch::IntegrationTest
   end
 
   test "should update list" do
-    patch list_url(@list), params: { list: { name: @list.name, title: @list.title } }
+    patch list_url(@list), params: { list: { name: @list.name, title: @list.title, art_id: @list.art_id } }
     assert_redirected_to list_url(@list)
   end
 
