@@ -1,6 +1,6 @@
 module Madmin
   class PostsController < Madmin::ResourceController
-    private
+    #private
 
     #def scoped_resources
     #  super.includes(:user)
