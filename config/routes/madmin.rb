@@ -12,7 +12,12 @@ namespace :madmin do
   resources :users
   resources :arts
   resources :articles
-  resources :posts
+  resources :posts do
+    collection do
+      get :bulk_import
+      get :export
+    end
+  end
   resources :tags
   resources :taggables
   namespace :active_storage do
